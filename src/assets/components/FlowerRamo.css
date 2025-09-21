@@ -1,0 +1,34 @@
+.ramo-container {
+  text-align: center;
+  margin-top: 2rem;
+  background-color: #f7dd74;
+  padding: 2rem;
+  border-radius: 12px;
+}
+
+.ramo {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin: 1rem 0;
+}
+
+.flor {
+  font-size: 2rem;
+  margin: 0.5rem;
+  animation: aparecer 0.5s ease-in;
+}
+
+button {
+  background-color: #ffd700;
+  border: none;
+  padding: 0.8rem 1.2rem;
+  font-size: 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+@keyframes aparecer {
+  from { transform: scale(0); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
